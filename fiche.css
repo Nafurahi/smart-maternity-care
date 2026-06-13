@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Design Pro et Lumineux pour la Fiche Prénatale (Smart Maternity)
+   Règles : 100% sans hashtag, lisibilité maximale, adapté pour l'école
+   ========================================================================== */
+
+body {
+    background-color: rgb(245, 245, 247);
+    color: rgb(50, 50, 52);
+    font-family: sans-serif;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.navigation {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.btn-retour {
+    display: inline-block;
+    color: darkcyan;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* En-tête Institutionnelle RDC */
+.ministere-header {
+    background-color: white;
+    border: 1px solid rgb(215, 215, 220);
+    border-radius: 15px 15px 0 0;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid darkcyan;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: rgb(100, 100, 105);
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.left-gov {
+    text-align: left;
+}
+
+.right-gov {
+    text-align: right;
+}
+
+.form-title-block h2 {
+    margin: 25px 0 5px 0;
+    color: rgb(44, 41, 48);
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+
+/* Blocs Blancs de Contenu */
+.form-section {
+    background-color: white;
+    border: 1px solid rgb(220, 220, 225);
+    border-radius: 0 0 15px 15px; /* S'accouple avec l'en-tête pour le premier bloc */
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    text-align: left;
+}
+
+/* Astuce pour séparer les blocs suivants de l'en-tête */
+.form-section + .form-section {
+    border-radius: 15px;
+}
+
+.form-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: darkcyan;
+    border-bottom: 1px solid rgb(240, 240, 245);
+    padding-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 13px;
+    font-weight: bold;
+    color: gray;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Alignement des formulaires */
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+}
+
+.size-full {
+    flex: 0 0 100%;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(110, 110, 115);
+    margin-bottom: 6px;
+}
+
+.form-group input, .form-group textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgb(210, 210, 215);
+    font-size: 14px;
+    background-color: rgb(250, 250, 252);
+    color: rgb(50, 50, 52);
+}
+
+.form-group textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* Grille des Cases à Cocher */
+.checkbox-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.checkbox-grid label {
+    flex: 0 0 48%;
+    min-width: 170px;
+    font-size: 13px;
+    color: rgb(70, 70, 72);
+    cursor: pointer;
+}
+
+/* Le Tableau de Suivi Médical */
+.overflow-x {
+    overflow-x: auto;
+}
+
+.suivi-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.suivi-table th, .suivi-table td {
+    border: 1px solid rgb(225, 225, 230);
+    padding: 8px;
+    text-align: center;
+}
+
+.suivi-table th {
+    background-color: rgb(245, 245, 247);
+    color: rgb(60, 60, 62);
+    font-weight: bold;
+}
+
+.table-input {
+    width: 90%;
+    padding: 5px;
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    font-size: 13px;
+    color: rgb(50, 50, 52);
+}
+
+/* Marges et Utilitaires */
+.margin-top-15 {
+    margin-top: 15px;
+}
+
+/* Bouton d'action médical */
+.btn-sauvegarder {
+    background-color: rgb(91, 192, 222); /* Bleu ciel Smart Maternity */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.btn-sauvegarder:hover {
+    background-color: deepskyblue;
+}

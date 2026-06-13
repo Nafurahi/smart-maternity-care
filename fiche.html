@@ -1,0 +1,189 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche de Consultation Prénatale - Smart Maternity</title>
+    <link rel="stylesheet" href="fiche.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="navigation">
+            <a href="espace.html" class="btn-retour">← Retour au Tableau de Bord</a>
+        </div>
+
+        <div class="ministere-header">
+            <div class="header-top">
+                <div class="left-gov">
+                    <strong>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</strong><br>
+                    <span>MINISTÈRE DE LA SANTÉ PUBLIQUE</span>
+                </div>
+                <div class="right-gov">
+                    <strong>FORCES ARMÉES</strong><br>
+                    <span>CORPS DE SANTÉ MILITAIRE</span>
+                </div>
+            </div>
+            <div class="form-title-block">
+                <h2>FICHE DE CONSULTATION PRÉNATALE</h2>
+            </div>
+        </div>
+
+        <form action="espace.html" method="GET">
+            
+            <div class="form-section">
+                <h3>1. Identité de la Femme Enceinte</h3>
+                <div class="form-grid">
+                    <div class="form-group size-full">
+                        <label>Nom et Post-Nom</label>
+                        <input type="text" placeholder="Ex: Sarah Mubiala">
+                    </div>
+                    <div class="form-group">
+                        <label>Date de naissance</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>État matrimonial</label>
+                        <input type="text" placeholder="Ex: Mariée">
+                    </div>
+                    <div class="form-group size-full">
+                        <label>Adresse résidentielle (Kinshasa)</label>
+                        <input type="text" placeholder="Ex: N° 45, Av. de la Justice, Gombe">
+                    </div>
+                    <div class="form-group">
+                        <label>Téléphone</label>
+                        <input type="tel" placeholder="Ex: +243 81... ">
+                    </div>
+                    <div class="form-group">
+                        <label>Groupe Sanguin & Rhésus</label>
+                        <input type="text" placeholder="Ex: O+">
+                    </div>
+                    <div class="form-group">
+                        <label>Date des Dernières Règles (DDR)</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>Date Prévue d'Accouchement (DPA)</label>
+                        <input type="date">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>2. Antécédents Médicaux & Obstétricaux</h3>
+                <div class="checkbox-container">
+                    <p class="section-subtitle">Antécédents médicaux à cocher :</p>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox"> HTA (Hypertension)</label>
+                        <label><input type="checkbox"> Diabète (DBT)</label>
+                        <label><input type="checkbox"> Tuberculose (TBC)</label>
+                        <label><input type="checkbox"> VIH / Sida</label>
+                        <label><input type="checkbox"> Drépanocytose (Anémie SS)</label>
+                        <label><input type="checkbox"> Césarienne antérieure</label>
+                    </div>
+                </div>
+                <div class="form-grid margin-top-15">
+                    <div class="form-group">
+                        <label>Nombre de grossesses (Gestité)</label>
+                        <input type="number" placeholder="Ex: 2">
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre d'accouchements (Parité)</label>
+                        <input type="number" placeholder="Ex: 1">
+                    </div>
+                    <div class="form-group">
+                        <label>Enfants en vie</label>
+                        <input type="number" placeholder="Ex: 1">
+                    </div>
+                    <div class="form-group">
+                        <label>Avortements / Fausses couches</label>
+                        <input type="number" placeholder="Ex: 0">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>3. Mesures Préventives & Vaccinations</h3>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox"> Vaccination VAT 1 fait</label>
+                    <label><input type="checkbox"> Vaccination VAT 2 fait</label>
+                    <label><input type="checkbox"> Supplémentation Fer + Acide folique</label>
+                    <label><input type="checkbox"> Traitement Vermifuge (Mebendazole)</label>
+                    <label><input type="checkbox"> Dort sous Moustiquaire Imprégnée (MILD)</label>
+                    <label><input type="checkbox"> Dépistage Cancer du Col effectué</label>
+                </div>
+            </div>
+
+            <div class="form-section overflow-x">
+                <h3>4. Évolution Clinique et Constantes (Tableau de Suivi)</h3>
+                <p class="section-subtitle">Historique des examens par visite :</p>
+                
+                <table class="suivi-table">
+                    <thead>
+                        <tr>
+                            <th>Date Visite</th>
+                            <th>Poids (kg)</th>
+                            <th>Tension (TA)</th>
+                            <th>Hauteur Utérine (cm)</th>
+                            <th>Cœur Fœtal (BCF)</th>
+                            <th>Œdèmes (+/-)</th>
+                            <th>Protéinurie</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="date" value="2026-03-10"></td>
+                            <td><input type="number" value="62" class="table-input"></td>
+                            <td><input type="text" value="11/7" class="table-input"></td>
+                            <td><input type="number" value="16" class="table-input"></td>
+                            <td><input type="text" value="142" class="table-input"></td>
+                            <td><input type="text" value="Non" class="table-input"></td>
+                            <td><input type="text" value="Négatif" class="table-input"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="date" value="2026-04-14"></td>
+                            <td><input type="number" value="64" class="table-input"></td>
+                            <td><input type="text" value="12/8" class="table-input"></td>
+                            <td><input type="number" value="20" class="table-input"></td>
+                            <td><input type="text" value="145" class="table-input"></td>
+                            <td><input type="text" value="Non" class="table-input"></td>
+                            <td><input type="text" value="Négatif" class="table-input"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="date"></td>
+                            <td><input type="number" placeholder="--" class="table-input"></td>
+                            <td><input type="text" placeholder="--/--" class="table-input"></td>
+                            <td><input type="number" placeholder="--" class="table-input"></td>
+                            <td><input type="text" placeholder="--" class="table-input"></td>
+                            <td><input type="text" placeholder="--" class="table-input"></td>
+                            <td><input type="text" placeholder="--" class="table-input"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="form-section">
+                <h3>5. Conduite à Tenir & Prochain Rendez-vous</h3>
+                <div class="form-group size-full">
+                    <label>Observations médicales / Signes de danger détectés (Pâleur, Fièvre, etc.)</label>
+                    <textarea placeholder="RAS. Évolution normale de la grossesse. Recommander le repos."></textarea>
+                </div>
+                <div class="form-grid margin-top-15">
+                    <div class="form-group">
+                        <label>Date du prochain rendez-vous (CS / Médecin)</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>Nom de l'accoucheur / Médecin</label>
+                        <input type="text" placeholder="Ex: Dr. MBO Mandundu">
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-sauvegarder">Enregistrer les données de la fiche</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

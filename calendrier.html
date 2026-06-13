@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon calendrier </title>
+
+    <!-- Inclusion de la bibliothèque FullCalendar -->
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+
+    <!-- Polices Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Liaison avec le fichier de style CSS -->
+    <link rel="stylesheet" href="calendrier.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Mon Calendrier Prénatal</h1>
+            <p>Suivi de ma grossesse et de mes rendez-vous médicaux</p>
+        </header>
+
+        <!-- Conteneur principal du calendrier -->
+        <div class="calendar-card">
+            <div id="calendar"></div>
+        </div>
+
+        <!-- Légende des couleurs -->
+        <div class="legend">
+            <div class="legend-item"><div class="legend-color" style="background: #ff85a1;"></div>Échographies</div>
+            <div class="legend-item"><div class="legend-color" style="background: #6ba4ff;"></div>Consultations obligatoires</div>
+            <div class="legend-item"><div class="legend-color" style="background: #4fd1c5;"></div>Séances bien-être / Préparation</div>
+            <div class="legend-item"><div class="legend-color" style="background: #ecc94b;"></div>Examens en laboratoire</div>
+        </div>
+    </div>
+    </section>
+     <section class="btn">
+        <a href="index.html" class="btn-retour">← Accueil</a>
+    </section>
+
+    <!-- Liaison avec le script de configuration JavaScript -->
+    <script src="calendrier.js"></script>
+</body>
+</html>

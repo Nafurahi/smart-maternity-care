@@ -1,0 +1,99 @@
+/* Fond d'écran global texturé reprenant les nuances sombres et crèmes */
+body {
+    background: radial-gradient(circle, #4a3b37 0%, #3a2e2b 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Effet Transparence Floutée (Glassmorphism image_2.png) */
+.glass-box {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    max-width: 450px;
+    width: 100%;
+}
+.glass-box.large { max-width: 650px; }
+.glass-box.banner { max-width: 700px; padding: 60px; font-family: 'Playfair Display', serif; }
+
+/* Éléments de formulaire */
+.user-icon { font-size: 4rem; color: #f1f8db; margin-bottom: 10px; }
+h2, h3 { margin-bottom: 20px; font-weight: 400; }
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #fff;
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+/* Bouton principal (Couleur crème du bouton contact d'origine) */
+.btn-main {
+    background: #f1f8db;
+    color: #3a2e2b;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: transform 0.2s;
+}
+.btn-main:hover { transform: scale(1.03); }
+
+/* Architecture du Tableau de Bord (image_3.png) */
+.dashboard-container { max-width: 850px; width: 100%; display: flex; flex-direction: column; gap: 20px; }
+.dash-block {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    transition: background 0.3s, transform 0.2s;
+
+}
+.dash-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.clickable { text-align: center; cursor: pointer; transition: background 0.3s; }
+.clickable:hover { background: rgba(255, 255, 255, 0.12); }
+.clickable i { font-size: 2rem; color: #f1f8db; margin-bottom: 10px; }
+.form-inline { display: flex; gap: 10px; flex-wrap: wrap; }
+.form-inline input { flex: 1; min-width: 150px; }
+
+/* Système de transitions et d'apparition */
+.hidden { display: none !important; }
+.scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; }
+.scroll-reveal.active { opacity: 1; transform: translateY(0); }
+
+
+
+.dash-block a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: rgb(87, 38, 38); /* Couleur de fond du bouton */
+    color: white;              /* Texte en blanc */
+    text-decoration: none;     /* ENLÈVE LA LIGNE SOUS LE TEXTE */
+    border-radius: 20px;       /* Bords arrondis style bouton */
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+/* Effet quand on passe la souris sur le bouton */
+.dash-block a:hover {
+    background-color: #5a2a2a; /* Le bouton devient un peu plus foncé */
+    text-decoration: none;     /* S'assure que la ligne ne réapparaît pas */
+}

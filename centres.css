@@ -1,0 +1,59 @@
+/* CSS simple - Uniquement des balises, des classes et des couleurs sans hashtag */
+
+body {
+    background-color: rgb(44, 41, 48); /* Fond sombre en RGB */
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.header-section {
+    margin-bottom: 30px;
+}
+
+.btn-retour {
+    display: inline-block;
+    color: deepskyblue; /* Nom de couleur direct */
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.centres-grid {
+    display: block;
+}
+
+.centre-card {
+    background-color: rgba(255, 255, 255, 0.08); /* Transparence vitre */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.centre-card h3 {
+    margin-top: 0;
+    color: white;
+}
+
+.centre-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: lightgray; /* Nom de couleur direct */
+}
+
+.badge-ouvert {
+    display: inline-block;
+    background-color: rgb(91, 192, 222); /* Bleu ciel en RGB */
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    margin-top: 10px;
+}

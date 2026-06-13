@@ -1,0 +1,63 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url(https://i.pinimg.com/1200x/41/95/06/419506ae26a3db0344c7bc54ba040e03.jpg); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    color: #3D2314;           
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 2px solid rgb(109, 38, 38); 
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+}
+header h1 {
+    font-family: 'Georgia', serif;
+    color: brown; 
+    font-size: 32px;
+}
+header p {
+    color: black; 
+    font-style: italic;
+    margin-top: 5px;
+}
+
+main {
+    display: block;
+}
+section {
+    margin-bottom: 35px;
+    padding: 20px;
+    background-color: beige;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(61, 35, 20, 0.05); 
+ }
+section h2 {
+    font-family: 'Georgia', serif;
+    color: rgb(109, 38, 38); 
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+section p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: brown;
+}
+
+.btn-retour {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: rgb(103, 17, 31); 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+
+}

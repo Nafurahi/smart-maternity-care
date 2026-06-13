@@ -1,0 +1,88 @@
+body {   
+background-image: url(https://i.pinimg.com/1200x/20/53/33/205333fbf8de12fd4fb2d887b5579aeb.jpg);
+background-position: center;
+background-repeat: no-repeat; /* Empêche la répétition de l'image */
+background-size: cover; /* Remplit l'image pour couvrir tout le fond */
+ }
+
+.contact-section {
+    background: #3a2e2b;
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 40px;
+    max-width: 900px;
+    margin: 40px auto;
+    font-family: 'Poppins', sans-serif;
+}
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.contact-info, .contact-form-container {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* Liens et icônes */
+.info-links a, .social-icons a {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.info-links i, .social-icons i {
+    color: #f1f8db; 
+    margin-right: 10px;
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+/* Formulaire rapide */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: #fff;
+}
+.btn-submit {
+    background: #f1f8db;
+    color: #3a2e2b;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-retour {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: rgb(103, 17, 31); 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+/* --- LE CSS POUR L'APPARITION --- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

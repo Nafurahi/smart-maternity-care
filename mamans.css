@@ -1,0 +1,65 @@
+
+body {
+    background-image : url(https://i.pinimg.com/1200x/20/53/33/205333fbf8de12fd4fb2d887b5579aeb.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(50, 50, 50); 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.header-section {
+    margin-bottom: 30px;
+}
+
+.header-section{
+    text-align: center;
+    color: rgb(74, 34, 34);
+}
+
+.btn-retour {
+    display: inline-block;
+    color: darkcyan; /* Couleur textuelle directe */
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.temoignages-grid {
+    display: block;
+}
+
+.maman-card {
+    background-color: white; /* Cartes blanches pour bien ressortir sur le fond gris */
+    border: 1px solid rgb(220, 220, 224);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.maman-card h3 {
+    margin-top: 0;
+    color: rgb(44, 41, 48); /* Teinte sombre rappelant ton ancien fond */
+}
+
+.statut {
+    font-size: 13px;
+    color: gray;
+    font-style: italic;
+    margin: 5px 0 12px 0;
+}
+
+.texte-avis {
+    font-size: 14px;
+    line-height: 1.4;
+    color: rgb(80, 80, 80);
+}
+

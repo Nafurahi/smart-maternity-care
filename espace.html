@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Maman - Smart Maternity Care</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="espace.css">
+</head>
+<body>
+
+    <!-- ÉTAPE 1 : Connexion -->
+    <div id="step-login" class="scroll-reveal active">
+        <div class="glass-box">
+            <div class="user-icon"><i class="fas fa-user-circle"></i></div>
+            <h2>Identifiant</h2>
+            <form id="form-login" onsubmit="nextStep(event, 'step-profile')">
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-main">Se connecter</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ÉTAPE 2 : Questionnaire Médical -->
+    <div id="step-profile" class="scroll-reveal hidden">
+        <div class="glass-box large">
+            <h2>Tout sur moi !</h2>
+            <form onsubmit="nextStep(event, 'step-welcome')">
+                <div class="form-grid">
+                    <input type="number" placeholder="2. Taille (cm)" required>
+                    <input type="text" placeholder="3. Allergies">
+                    <input type="text" placeholder="4. Maladie chronique">
+                    <input type="date" placeholder="5. Date du terme" required>
+                    <input type="date" placeholder="6. Dernières règles" required>
+                </div>
+                <button type="submit" class="btn-main">Enregistrer</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ÉTAPE 3 : Message de Bienvenue -->
+    <div id="step-welcome" class="scroll-reveal hidden">
+        <div class="glass-box banner">
+            <h2>Bienvenue dans votre espace Maman !</h2>
+            <button onclick="goToDashboard()" class="btn-main">Accéder au Tableau</button>
+        </div>
+    </div>
+
+    <!-- ÉTAPE 4 : Tableau de Bord -->
+    <div id="step-dashboard" class="scroll-reveal hidden">
+        <div class="dashboard-container">
+            
+            <!-- Bloc du haut : Mises à jour -->
+            <div class="dash-block main-update">
+                <h3>Vos dernières mises à jour</h3>
+            </div>
+
+            <!-- Blocs du milieu : Actions rapides -->
+            <div class="dash-grid">
+                
+                <!-- 1. Mes Rendez-vous  -->
+                <div class="dash-block clickable">
+                    <i class="fas fa-notes-medical"></i>
+                    <h4>Mes Rendez-vous</h4>
+                    <a href="calendrier.html">voir le calendrier</a>
+                    
+                </div>
+
+                <!-- 2. Gestion du compte & conseils -->
+                <div class="dash-block clickable">
+                    <i class="fas fa-user-cog"></i>
+                    <h4>Gestion du compte & conseils</h4>
+                    <a href="conseils.html">voir les conseils</a>
+                </div>
+
+                <!-- 3. Nos experts -->
+                <div class="dash-block">
+                    <h4>Nos experts</h4>
+                    <a href="experts.html">voir les experts</a>
+                </div>
+
+                <!-- 4. Nos Mamans -->
+                <div class="dash-block">
+                    <h4>Nos Mamans</h4>
+                    <a href="mamans.html">voir les témoignages</a>
+                </div>
+
+                <!-- 5. Nos centres de santé (Nouveau Bloc) -->
+                <div class="dash-block">
+                    <h4>Nos centres de santé</h4>
+                    <a href="centres.html">voir les centres</a>
+                </div>
+ 
+                <div class="dash-block">
+                    <h4>Fiche de suivi prénatal</h4>
+                    <a href="fiche.html">voir ma fiche</a>
+                </div>
+            </div> <!-- Fin de la dash-grid -->
+
+        </div>
+    </div>
+
+    <script src="espace.js"></script>
+</body>
+</html>

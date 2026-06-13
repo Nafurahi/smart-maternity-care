@@ -1,0 +1,90 @@
+/* Design général : ambiance Marron, Bordeaux et Doré */
+body {
+    background-image: url(https://i.pinimg.com/1200x/20/53/33/205333fbf8de12fd4fb2d887b5579aeb.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+.experts-header h1 {
+    font-size: 2.5rem;
+    color: rgb(44, 41, 48); /* Teinte sombre et élégante pour le titre */
+    margin-bottom: 20px;
+}
+
+.experts-header p {
+    color: black;
+    margin-bottom: 40px;
+    font-size: 20px;
+}
+
+/* Grille pour aligner les deux cartes côte à côte */
+.experts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* La carte du médecin (Style moderne et épuré) */
+.expert-card {
+    background-color: white; /* Fond blanc pour faire ressortir la carte */
+    border: 1px solid rgb(220, 220, 225);
+    border-radius: 20px;
+    width: 300px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.04); /* Ombre très légère */
+}
+
+.expert-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.expert-info {
+    padding: 20px;
+    text-align: left; /* Aligné à gauche pour faire plus pro */
+}
+
+/* Spécialité médicale (ex: Gynécologue) */
+.specialty {
+    color: darkcyan; /* Remplacement du jaune illisible par un bleu/vert pro */
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.expert-info h3 {
+    margin: 5px 0 10px 0;
+    color: rgb(44, 41, 48);
+}
+
+.expert-info p {
+    color: rgb(100, 100, 105);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+/* Le bouton d'action "Prendre RDV" */
+.btn-contact {
+    background-color: rgb(91, 192, 222); /* Même joli bleu ciel que ton dashboard */
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Effet au survol du bouton */
+.btn-contact:hover {
+    background-color: deepskyblue;
+}
